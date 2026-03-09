@@ -56,5 +56,7 @@ def update(frame):
 ani = animation.FuncAnimation(
     fig, update, frames=len(df), interval=20, blit=True
 )
+for i in range(10):
+    print(i)
 
 plt.show()
